@@ -2241,6 +2241,7 @@ Miura, Hirofumi and Shimoyama, Isao
 
 ## <a id="datasets"> Datasets <a href="#table-of-contents">🔝</a> </a> 
 To be updated...     
+* **PLAICraft**, 2025. [[link]](https://arxiv.org/abs/2505.12707)
 * **AgiBot World**, 2025. [[link]](https://github.com/OpenDriveLab/AgiBot-World)
 * **RoboVerse**, 2025. [[link]](https://roboverseorg.github.io/)
 * **RefSpatial**, 2025. [[link]](https://huggingface.co/datasets/JingkunAn/RefSpatial)
