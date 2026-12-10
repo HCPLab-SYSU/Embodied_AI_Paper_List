@@ -532,6 +532,10 @@ Klein, Georg, David, Murray.
 [[page]](https://ieeexplore.ieee.org/abstract/document/4538852/)
 
 ### 3D Visual Perception and Grounding
+* **Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**, NeurIPS, 2026  
+Chentao Cao, Zhanke Zhou, Sangni Duan, Bo Han, Hang Li.  
+[[paper]](https://arxiv.org/abs/2611.11344) [[code]](https://github.com/tmlr-group/Spatial-Harness) [[page]](https://spatial-harness.github.io/)
+
 * **ReasonGrounder: LVLM-Guided Hierarchical Feature Splatting for Open-Vocabulary 3D Visual Grounding**, CVPR, 2025  
 Zhenyang Liu, Yikai Wang, Sixiao Zheng, Tongying Pan, Longfei Liang, Yanwei Fu, Xiangyang Xue.  
 [[page]](https://arxiv.org/pdf/2503.23297)
