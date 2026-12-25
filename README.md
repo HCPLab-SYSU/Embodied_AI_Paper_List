@@ -1688,6 +1688,10 @@ Brohan, Anthony, Noah, Brown, Justice, Carbajal, Yevgen, Chebotar, Joseph, Dabis
 
 ### Embodied Manipulation & Control
 
+* **WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**, arXiv, 2026.    
+WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, Yue Wang.       
+[[page](https://arxiv.org/abs/2612.40532)] [[Project](https://worldengine.ai/wedex/)] [[Code](https://github.com/worldEngineDev/WEDex-Harness)]
+
 * **CRAVES: Controlling Robotic Arm with a Vision-Based Economic System**, CVPR, 2019.
 Yiming Zuo, Weichao Qiu, Lingxi Xie, Fangwei Zhong, Yizhou Wang, Alan L. Yuille.
 [[page](https://doi.org/10.1109/CVPR.2019.00434)]
